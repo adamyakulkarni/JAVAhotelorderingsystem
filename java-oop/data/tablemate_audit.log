@@ -1,0 +1,99 @@
+[2026-12-22 22:03:29] Seeded 11 South Indian restaurants (Basavanagudi & Bengaluru) and 5 accounts.
+[2026-12-22 22:13:15] [2026-12-22 22:13:14] CUSTOMER #5: Aadesh (aadesh@tablemate.com) signed in (#my-bookings)
+[2026-12-22 22:13:15] [2026-12-22 22:13:14] PARTNER #2: Adamya (Vidyarthi Bhavan) -> Restaurant #1 signed in (#dashboard)
+[2026-12-22 22:13:15] [2026-12-22 22:13:14] ADMIN #1: System Administrator signed in (#admin)
+[2026-12-22 22:13:15] Booking #1 confirmed for Aadesh at 2026-12-23 13:00
+[2026-12-22 22:13:15] Customer updated booking #1
+[2026-12-22 22:13:15] Customer cancelled booking #1
+[2026-12-22 22:20:08] Loaded persisted store (11 restaurants, 0 bookings).
+[2026-12-22 22:21:21] Loaded persisted store (11 restaurants, 0 bookings).
+[2026-12-22 22:22:20] [2026-12-22 22:22:20] ADMIN #1: System Administrator signed in (#admin)
+[2026-12-26 07:12:21] Loaded data via MySQL JDBC (11 restaurants, 2 bookings).
+[2026-12-26 07:12:36] SlotMonitor check: 1 confirmed bookings active.
+[2026-12-26 07:12:52] SlotMonitor check: 1 confirmed bookings active.
+[2026-12-26 07:13:07] SlotMonitor check: 1 confirmed bookings active.
+[2026-12-26 07:13:22] SlotMonitor check: 1 confirmed bookings active.
+[2026-12-26 07:13:37] SlotMonitor check: 1 confirmed bookings active.
+[2026-12-26 07:13:51] SlotMonitor check: 1 confirmed bookings active.
+[2026-12-26 07:14:07] SlotMonitor check: 1 confirmed bookings active.
+[2026-12-26 07:14:22] SlotMonitor check: 1 confirmed bookings active.
+[2026-12-26 07:14:37] SlotMonitor check: 1 confirmed bookings active.
+[2026-12-26 07:14:51] SlotMonitor check: 1 confirmed bookings active.
+[2026-12-26 07:15:06] SlotMonitor check: 1 confirmed bookings active.
+[2026-12-26 07:15:22] SlotMonitor check: 1 confirmed bookings active.
+[2026-12-26 07:15:37] SlotMonitor check: 1 confirmed bookings active.
+[2026-12-26 07:15:52] SlotMonitor check: 1 confirmed bookings active.
+[2026-12-26 07:16:07] SlotMonitor check: 1 confirmed bookings active.
+[2026-12-26 07:16:21] SlotMonitor check: 1 confirmed bookings active.
+[2026-12-26 07:16:37] SlotMonitor check: 1 confirmed bookings active.
+[2026-12-26 07:16:52] SlotMonitor check: 1 confirmed bookings active.
+[2026-12-26 07:17:07] SlotMonitor check: 1 confirmed bookings active.
+[2026-12-26 07:17:19] [2026-12-26 07:17:19] CUSTOMER #5: Aadesh (aadesh@tablemate.com) signed in (#my-bookings)
+[2026-12-26 07:17:19] [2026-12-26 07:17:19] PARTNER #2: Adamya (Vidyarthi Bhavan) -> Restaurant #1 signed in (#dashboard)
+[2026-12-26 07:17:19] Booking #3 confirmed for Aadesh at 2026-12-27 13:00
+[2026-12-26 07:17:19] [2026-12-26 07:17:19] PARTNER #2: Adamya (Vidyarthi Bhavan) -> Restaurant #1 signed in (#dashboard)
+[2026-12-26 07:17:22] SlotMonitor check: 1 confirmed bookings active.
+[2026-12-26 07:17:36] SlotMonitor check: 1 confirmed bookings active.
+[2026-12-26 07:26:08] Loaded persisted File I/O store (11 restaurants, 2 bookings).
+[2026-12-26 07:26:23] SlotMonitor check: 1 confirmed bookings active.
+[2026-12-26 07:26:38] SlotMonitor check: 1 confirmed bookings active.
+[2026-12-26 07:26:51] [2026-12-26 07:26:50] CUSTOMER #5: Aadesh (aadesh@tablemate.com) signed in (#my-bookings)
+[2026-12-26 07:26:54] SlotMonitor check: 1 confirmed bookings active.
+[2026-12-26 07:27:09] SlotMonitor check: 1 confirmed bookings active.
+[2026-12-26 07:27:23] SlotMonitor check: 1 confirmed bookings active.
+[2026-12-26 07:27:38] SlotMonitor check: 1 confirmed bookings active.
+[2026-12-26 07:27:39] Booking #4 confirmed for Aadesh at 2026-12-26 07:30
+[2026-12-26 07:27:54] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:28:09] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:28:23] [2026-12-26 07:28:23] PARTNER #2: Adamya (Vidyarthi Bhavan) -> Restaurant #1 signed in (#dashboard)
+[2026-12-26 07:28:24] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:28:38] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:28:53] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:29:09] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:29:24] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:29:39] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:29:54] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:29:58] [2026-12-26 07:29:58] ADMIN #1: System Administrator signed in (#admin)
+[2026-12-26 07:30:08] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:30:24] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:30:39] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:30:54] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:31:09] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:31:23] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:31:39] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:31:54] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:32:09] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:32:24] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:32:38] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:32:54] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:33:09] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:33:24] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:33:39] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:33:53] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:34:09] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:34:24] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:34:39] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:34:54] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:35:08] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:35:24] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:35:39] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:35:54] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:36:09] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:36:24] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:36:39] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:36:54] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:37:09] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:37:23] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:37:39] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:37:54] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:38:09] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:38:24] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:38:38] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:38:54] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:39:09] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:39:24] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:39:39] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:39:54] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:40:09] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:40:24] SlotMonitor check: 2 confirmed bookings active.
+[2026-12-26 07:40:39] SlotMonitor check: 2 confirmed bookings active.
